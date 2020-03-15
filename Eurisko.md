@@ -4,6 +4,8 @@ Written in [RLL-1](RLL1).
 # see also
 [AM](AM)
 
+[EURISKO Slots](EURISKO-Slots)
+
 # References
 [Why AM and Eurisko Appear to Work](http://www.aaai.org/Papers/AAAI/1983/AAAI83-059.pdf)
 
