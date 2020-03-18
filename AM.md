@@ -1,4 +1,7 @@
 Automated Mathematician. The System was developed by Lenat in ~1976.
+# (known) Implementations
+[akkartik/am-utexas](https://github.com/akkartik/am-utexas)
+
 # see also
 [AM heuristics](AM-Heuristics)
 
