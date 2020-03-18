@@ -9,6 +9,8 @@ Written in [RLL-1](RLL1).
 # References
 [Why AM and Eurisko Appear to Work](http://www.aaai.org/Papers/AAAI/1983/AAAI83-059.pdf)
 
+Eurisko: A program that learns new heuristics and domain concepts
+
 I [The nature of heuristics](https://apps.dtic.mil/dtic/tr/fulltext/u2/a096511.pdf)
 
 II [Theory formation by heuristic search: The nature of heuristics II: background and examples](https://blog.funcall.org/docs/am-eurisko/Heuristics_II.pdf)
