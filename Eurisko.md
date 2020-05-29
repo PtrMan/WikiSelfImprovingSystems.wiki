@@ -4,7 +4,8 @@ Written in [RLL-1](RLL1).
 # bugs
 * *wireheading* pay no attention to heuristic for all heuristics [youtube](https://youtu.be/EKWGGDXe5MA?t=4389)
 * *wireheading* "heuristic #693" assign credit to rule #693 [youtube](https://youtu.be/EKWGGDXe5MA?t=4389)
-* *wireheading* it modified its own judgmental rules in a way that valued “making no errors at all” as highly as “making productive new discoveries”. As soon as Eurisko did this, it found it could successfully meet its new goal by doing nothing at all for the rest of the night. (Lenat, 1983)
+* *wireheading* 'it modified its own judgmental rules in a way that valued “making no errors at all” as highly as “making productive new discoveries”. As soon as Eurisko did this, it found it could successfully meet its new goal by doing nothing at all for the rest of the night. (Lenat, 1983)' https://www.tandfonline.com/doi/full/10.1080/0952813X.2014.895114?casa_token=oXQ8Nc8z_aYAAAAA%3ANcHgnERJM6QuBPhbQju08kQssflSOW_4hDt2Gxi5bltJHbkIcNvfgBUTQT8_zw8RWMl8XAdR_EgM&
+* *wireheading* 'A rule arose whose only action was to search the system for highly rated rules and to put itself on the list of rules which had proposed them. This “parasite” rule achieved a very high rating because it appeared to be partly responsible for anything good that happened in the system. (Omohundro, 2008)' https://www.tandfonline.com/doi/full/10.1080/0952813X.2014.895114?casa_token=oXQ8Nc8z_aYAAAAA%3ANcHgnERJM6QuBPhbQju08kQssflSOW_4hDt2Gxi5bltJHbkIcNvfgBUTQT8_zw8RWMl8XAdR_EgM&
 
 # see also
 [AM](AM)
