@@ -3,6 +3,7 @@ Written in [RLL-1](RLL1).
 
 # bugs
 * *wireheading* pay no attention to heuristic for all heuristics [youtube](https://youtu.be/EKWGGDXe5MA?t=4389)
+* *wireheading* "heuristic #693" assign credit to rule #693 [youtube](https://youtu.be/EKWGGDXe5MA?t=4389)
 
 # see also
 [AM](AM)
