@@ -4,6 +4,7 @@ Written in [RLL-1](RLL1).
 # bugs
 * *wireheading* pay no attention to heuristic for all heuristics [youtube](https://youtu.be/EKWGGDXe5MA?t=4389)
 * *wireheading* "heuristic #693" assign credit to rule #693 [youtube](https://youtu.be/EKWGGDXe5MA?t=4389)
+* *wireheading* it modified its own judgmental rules in a way that valued “making no errors at all” as highly as “making productive new discoveries”. As soon as Eurisko did this, it found it could successfully meet its new goal by doing nothing at all for the rest of the night. (Lenat, 1983)
 
 # see also
 [AM](AM)
