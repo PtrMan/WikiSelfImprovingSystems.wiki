@@ -2,7 +2,7 @@ EURISKO was a recursivly self-improving System which was developed by Douglas Br
 Written in [RLL-1](RLL1).
 
 # bugs
-* *wireheading* creation of self-rewarding rule [youtube](https://youtu.be/EKWGGDXe5MA?t=4389)
+* *wireheading* pay no attention to heuristic for all heuristics [youtube](https://youtu.be/EKWGGDXe5MA?t=4389)
 
 # see also
 [AM](AM)
