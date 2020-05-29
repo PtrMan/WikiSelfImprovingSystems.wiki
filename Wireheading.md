@@ -1,7 +1,7 @@
 other examples of wireheading:
 
-https://youtu.be/nKJlF-olKmg?t=446
-TODO< search actual reference >
+* [GenProg](https://squareslab.github.io/genprog-code/)  https://youtu.be/nKJlF-olKmg?t=446
+
 
 # References
 
