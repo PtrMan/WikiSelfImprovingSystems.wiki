@@ -1,5 +1,5 @@
 EURISKO was a recursivly self-improving System which was developed by Douglas Bruce Lenat in ~1983.
-Written in [RLL-1](RLL1).
+Written in [RLL-1](RLL1). It was based on ["automated mathematician"](AM)
 
 # bugs
 * *wireheading* pay no attention to heuristic for all heuristics [youtube](https://youtu.be/EKWGGDXe5MA?t=4389)
