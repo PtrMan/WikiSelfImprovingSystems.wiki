@@ -1,0 +1,2 @@
+# References
+[Safely Crowd-Sourcing Critical Mass for a Self-improving Human-Level Learner/“Seed AI”](https://www.academia.edu/29182882/Safely_Crowd-Sourcing_Critical_Mass_for_a_Self-improving_Human-Level_Learner_Seed_AI_?email_work_card=minimal-title)
