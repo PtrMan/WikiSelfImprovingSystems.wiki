@@ -1,9 +1,9 @@
 Success-Story Algorithm was invented by Schmidhuber.<br />
 <br />
-*Success-Story criterion*<br/>
+**Success-Story criterion**<br/>
 The success-story criterion ensures that the agent learns to improve it's performance over time.<br />
 <br />
-*Assumptions*<br />
+**Assumptions:**<br />
 * agent has a utility function which decides which self-modifications are good or bad
 * success story criterion should be checked after a non-infinite time, else no self-improvement can take place (for example if the policy got completely rid of calls to SSC)
 # References
