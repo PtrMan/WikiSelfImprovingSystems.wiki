@@ -14,6 +14,10 @@ Written in [RLL-1](RLL1). It was based on ["automated mathematician"](AM)
 
 [EURISKO Slots](EURISKO-Slots)
 
+# articles
+
+https://blog.tomrochette.com/agi/papers/douglas-lenat-eurisko-a-program-that-learns-new-heuristics-and-domain-concepts
+
 # References
 [Why AM and Eurisko Appear to Work](http://www.aaai.org/Papers/AAAI/1983/AAAI83-059.pdf)
 
